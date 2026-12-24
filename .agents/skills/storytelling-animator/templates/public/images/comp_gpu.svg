@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#14181F"/>
+  <!-- Subtle green GPU glow -->
+  <ellipse cx="200" cy="200" rx="168" ry="110" fill="#76B900" opacity="0.22"/>
+  <!-- GPU Shroud Body -->
+  <rect x="28" y="102" width="344" height="186" rx="20" fill="#1F2937" stroke="#111111" stroke-width="6"/>
+  <!-- Green Accent Strip -->
+  <rect x="28" y="102" width="344" height="18" rx="8" fill="#76B900"/>
+  <!-- Dual Cooling Fans -->
+  <g>
+    <circle cx="124" cy="204" r="60" fill="#0F172A" stroke="#475569" stroke-width="5"/>
+    <circle cx="124" cy="204" r="18" fill="#76B900"/>
+    <path d="M 124 148 L 136 196 M 124 260 L 112 212 M 68 204 L 116 192 M 180 204 L 132 216" stroke="#94A3B8" stroke-width="8" stroke-linecap="round"/>
+
+    <circle cx="276" cy="204" r="60" fill="#0F172A" stroke="#475569" stroke-width="5"/>
+    <circle cx="276" cy="204" r="18" fill="#76B900"/>
+    <path d="M 276 148 L 288 196 M 276 260 L 264 212 M 220 204 L 268 192 M 332 204 L 284 216" stroke="#94A3B8" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <!-- PCIe Connector -->
+  <rect x="86" y="288" width="176" height="22" rx="4" fill="#EAB308" stroke="#111111" stroke-width="4"/>
+  <!-- Badge -->
+  <rect x="128" y="42" width="144" height="40" rx="12" fill="#76B900" stroke="#111111" stroke-width="4"/>
+  <text x="200" y="69" text-anchor="middle" font-family="monospace" font-size="22" font-weight="900" fill="#111111">3D GPU</text>
+</svg>

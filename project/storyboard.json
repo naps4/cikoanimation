@@ -1,0 +1,497 @@
+{
+  "title": "Kebohongan Terbesar: Gue OTW",
+  "handle": "@TheEngineer",
+  "theme": "paper_dot",
+  "captionStyle": "typewriter",
+  "mascotVariant": "pixel_cat",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationSec": 81.02,
+  "totalFrames": 4861,
+  "palette": {
+    "bg": "#F6F5F0",
+    "primary": "#18181B",
+    "accent": "#D94B0B",
+    "text": "#18181B"
+  },
+  "audio": {
+    "voiceover": "narasi.mp3",
+    "bgm": "bgm/lofi_tech.mp3",
+    "bgmVolume": 0.14
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "theme": "paper_dot",
+      "captionPosition": "top",
+      "narration": "Lo tau gak, kebohongan terbesar di Indonesia itu bukan janji politik, tapi dua kata: \"Gue OTW.\"",
+      "duration_sec": 7.85,
+      "transition": "zoom_punch",
+      "camera": { "zoomStart": 1.0, "zoomEnd": 1.06, "panX": -18, "shake": 0 },
+      "cards": [
+        {
+          "type": "phone_mockup",
+          "x": 540,
+          "y": 900,
+          "width": 820,
+          "headerText": "WhatsApp",
+          "title": "Temen Lo",
+          "subtitle": "Notifikasi baru • barusan",
+          "lines": [
+            "Janji Politik",
+            "Gue OTW",
+            "10 menit nyampe"
+          ],
+          "highlightIndex": 1,
+          "calloutRight": "HOAX NASIONAL"
+        }
+      ],
+      "props": [
+        {
+          "type": "question_mark",
+          "x": 870,
+          "y": 500,
+          "scale": 0.78,
+          "rotation": 11,
+          "delayFrames": 95,
+          "entrance": "pop",
+          "playSfx": true,
+          "sfxFile": "sfx/pop.mp3"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mascot",
+          "variant": "pixel_cat",
+          "pose": "talking",
+          "x": 210,
+          "y": 1400,
+          "scale": 0.84,
+          "glassesMode": "lowered",
+          "pawAction": "point_up",
+          "leaderTarget": { "x": 420, "y": 980 }
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "theme": "pastel_peach",
+      "captionPosition": "top",
+      "narration": "Ini bukan survei beneran ya, tapi kalau kita bedah, delapan puluh persen orang yang bilang OTW itu sebenernya masih di kamar mandi.",
+      "duration_sec": 8.20,
+      "transition": "spatial_pan",
+      "camera": { "zoomStart": 1.0, "zoomEnd": 1.05, "panX": -24, "shake": 0 },
+      "cards": [
+        {
+          "type": "stat_card",
+          "x": 540,
+          "y": 730,
+          "width": 780,
+          "headerText": "Bedah Fakta Santai",
+          "title": "Masih di Kamar Mandi",
+          "value": 80,
+          "suffix": "%",
+          "calloutLeft": "Bukan Survei Resmi",
+          "calloutRight": "80% KAMAR MANDI"
+        }
+      ],
+      "props": [
+        {
+          "type": "donut_metric_card",
+          "x": 300,
+          "y": 1180,
+          "scale": 0.9,
+          "rotation": -6,
+          "delayFrames": 120,
+          "entrance": "slide_up",
+          "label": "80% KAMAR MANDI",
+          "value": 80,
+          "suffix": "%",
+          "playSfx": true,
+          "sfxFile": "sfx/pop.mp3"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mascot",
+          "variant": "pixel_cat",
+          "pose": "talking",
+          "x": 820,
+          "y": 1380,
+          "scale": 0.84,
+          "glassesMode": "on",
+          "leaderTarget": { "x": 640, "y": 830 }
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "theme": "pastel_blue",
+      "captionPosition": "top",
+      "narration": "Boro-boro naik motor, megang handuk aja belum tentu. Biasanya mereka ngetik \"OTW\" sambil nunggu air ember penuh, atau lagi konser solo nyanyi lagu galau.",
+      "duration_sec": 11.05,
+      "transition": "overlapping",
+      "camera": { "zoomStart": 1.0, "zoomEnd": 1.05, "panX": 20, "shake": 0 },
+      "cards": [
+        {
+          "type": "checklist",
+          "x": 540,
+          "y": 780,
+          "width": 820,
+          "headerText": "Realita Kamar Mandi",
+          "title": "Aktivitas Saat Bilang OTW",
+          "lines": [
+            "[X] Udah naik motor",
+            "[X] Megang handuk",
+            "[✓] Nunggu air ember penuh",
+            "[✓] Konser solo lagu galau"
+          ],
+          "calloutRight": "HP BASAH 💧"
+        }
+      ],
+      "props": [
+        {
+          "type": "radio_wave",
+          "x": 250,
+          "y": 1210,
+          "scale": 0.82,
+          "rotation": -8,
+          "delayFrames": 260,
+          "entrance": "pop",
+          "playSfx": true,
+          "sfxFile": "sfx/pop.mp3"
+        },
+        {
+          "type": "lottie_fx",
+          "x": 870,
+          "y": 510,
+          "scale": 0.85,
+          "label": "pulse_radar",
+          "delayFrames": 180,
+          "playSfx": false
+        }
+      ],
+      "characters": [
+        {
+          "id": "mascot",
+          "variant": "pixel_cat",
+          "pose": "laughing",
+          "x": 815,
+          "y": 1385,
+          "scale": 0.82,
+          "glassesMode": "off",
+          "pawAction": "cheer",
+          "leaderTarget": { "x": 620, "y": 910 }
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "theme": "pastel_lavender",
+      "captionPosition": "top",
+      "narration": "Lanjut, lima belas persen sisanya? Itu golongan yang baru banget melek.",
+      "duration_sec": 4.95,
+      "transition": "slide",
+      "camera": { "zoomStart": 1.0, "zoomEnd": 1.04, "panX": -20, "shake": 0 },
+      "cards": [
+        {
+          "type": "doc_card",
+          "x": 540,
+          "y": 750,
+          "width": 820,
+          "stepBadge": "15%",
+          "headerText": "Golongan Kedua",
+          "title": "Baru Banget Melek",
+          "accentWord": "Melek",
+          "subtitle": "Mata masih berat, nyawa masih loading",
+          "calloutRight": "15% BARU BANGUN"
+        }
+      ],
+      "props": [
+        {
+          "type": "radial_gauge",
+          "x": 300,
+          "y": 1190,
+          "scale": 0.86,
+          "rotation": 5,
+          "delayFrames": 45,
+          "entrance": "pop",
+          "label": "TINGKAT SADAR",
+          "beforeLabel": "Melek",
+          "beforeValue": 15,
+          "afterLabel": "Ngantuk",
+          "afterValue": 85,
+          "playSfx": true,
+          "sfxFile": "sfx/pop.mp3"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mascot",
+          "variant": "pixel_cat",
+          "pose": "thinking",
+          "x": 820,
+          "y": 1390,
+          "scale": 0.82,
+          "glassesMode": "lowered",
+          "leaderTarget": { "x": 640, "y": 850 }
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "theme": "cyber_lavender",
+      "captionPosition": "top",
+      "narration": "Niatnya cuma mau merem lima menit sebelum berangkat, eh bangun-bangun langit udah berubah warna. Pas ditanya di mana, jarinya refleks ngetik \"OTW\", padahal nyawanya aja masih ketinggalan di alam mimpi.",
+      "duration_sec": 12.70,
+      "transition": "glitch",
+      "camera": { "zoomStart": 1.0, "zoomEnd": 1.06, "panX": 22, "shake": 0 },
+      "cards": [
+        {
+          "type": "stopwatch_split",
+          "x": 540,
+          "y": 790,
+          "width": 840,
+          "title": "Niat Merem",
+          "subtitle": "Cuma",
+          "accentWord": "5 MENIT",
+          "value": 5,
+          "calloutLeft": "Refleks Ketik: \"OTW\" ⌨️"
+        }
+      ],
+      "props": [
+        {
+          "type": "clock",
+          "x": 870,
+          "y": 500,
+          "scale": 0.7,
+          "rotation": 9,
+          "delayFrames": 55,
+          "entrance": "pop",
+          "playSfx": true,
+          "sfxFile": "sfx/click.mp3"
+        },
+        {
+          "type": "stars_moon",
+          "x": 240,
+          "y": 1200,
+          "scale": 0.84,
+          "rotation": -10,
+          "delayFrames": 130,
+          "entrance": "pop",
+          "playSfx": true,
+          "sfxFile": "sfx/pop.mp3"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mascot",
+          "variant": "pixel_cat",
+          "pose": "shocked",
+          "x": 820,
+          "y": 1390,
+          "scale": 0.82,
+          "glassesMode": "off",
+          "leaderTarget": { "x": 620, "y": 1005 }
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "theme": "pastel_sand",
+      "captionPosition": "top",
+      "narration": "Jujur aja, gue juga sering gini sih. Malu-maluin emang, tapi gimana dong, kasur tuh punya gaya gravitasi sendiri.",
+      "duration_sec": 9.05,
+      "transition": "blurry",
+      "camera": { "zoomStart": 1.0, "zoomEnd": 1.04, "panX": -16, "shake": 0 },
+      "cards": [
+        {
+          "type": "alert_stack",
+          "x": 540,
+          "y": 820,
+          "width": 840,
+          "headerText": "Pengakuan Jujur",
+          "title": "Gravitasi Kasur",
+          "lines": [
+            "Bed Gravity · System Notice",
+            "Niat bangun: 100% · Energi: 0%",
+            "Ketarik lagi jatuh ke bantal...",
+            "KASUR PUNYA GRAVITASI SENDIRI"
+          ],
+          "calloutRight": "RELATE"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mascot",
+          "variant": "pixel_cat",
+          "pose": "sad",
+          "x": 220,
+          "y": 1400,
+          "scale": 0.84,
+          "glassesMode": "lowered",
+          "leaderTarget": { "x": 420, "y": 950 }
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "theme": "sage",
+      "captionPosition": "top",
+      "narration": "Nah, yang lima persen terakhir ini spesies paling langka. Mereka yang beneran udah di jalan.",
+      "duration_sec": 6.30,
+      "transition": "zoom_punch",
+      "camera": { "zoomStart": 1.0, "zoomEnd": 1.06, "panX": 18, "shake": 0 },
+      "cards": [
+        {
+          "type": "card_3d_showcase",
+          "x": 540,
+          "y": 770,
+          "width": 840,
+          "headerText": "5% Spesies Terakhir",
+          "title": "Spesies Paling Langka",
+          "accentWord": "Langka",
+          "subtitle": "Beneran udah di jalan, bukan wacana ✨",
+          "calloutRight": "5% DI JALAN"
+        }
+      ],
+      "props": [
+        {
+          "type": "lottie_fx",
+          "x": 240,
+          "y": 1190,
+          "scale": 1.0,
+          "label": "sparkle_burst",
+          "delayFrames": 30,
+          "playSfx": true,
+          "sfxFile": "sfx/chime.mp3"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mascot",
+          "variant": "pixel_cat",
+          "pose": "excited",
+          "x": 820,
+          "y": 1380,
+          "scale": 0.84,
+          "glassesMode": "on",
+          "pawAction": "cheer",
+          "leaderTarget": { "x": 640, "y": 870 }
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "theme": "pastel_mint",
+      "captionPosition": "top",
+      "narration": "Kalau lo punya temen yang bilang OTW dan beneran udah di atas motor, buruan deh lo jaga baik-baik. Itu temen udah setara sama barang antik, susah banget dicari!",
+      "duration_sec": 10.00,
+      "transition": "paper_rip",
+      "camera": { "zoomStart": 1.0, "zoomEnd": 1.05, "panX": -22, "shake": 0 },
+      "cards": [
+        {
+          "type": "doc_card",
+          "x": 540,
+          "y": 770,
+          "width": 820,
+          "stepBadge": "LEGEND",
+          "headerText": "Bingkai Emas Museum",
+          "title": "Setara Barang Antik",
+          "accentWord": "Antik",
+          "subtitle": "Helm lengkap, beneran udah di atas motor",
+          "calloutLeft": "JAGA BAIK-BAIK",
+          "calloutRight": "SUSAH DICARI 🏛️"
+        }
+      ],
+      "props": [
+        {
+          "type": "shield",
+          "x": 250,
+          "y": 1190,
+          "scale": 0.82,
+          "rotation": -8,
+          "delayFrames": 140,
+          "entrance": "pop",
+          "playSfx": true,
+          "sfxFile": "sfx/pop.mp3"
+        },
+        {
+          "type": "heart",
+          "x": 870,
+          "y": 500,
+          "scale": 0.72,
+          "rotation": 10,
+          "delayFrames": 210,
+          "entrance": "pop",
+          "playSfx": true,
+          "sfxFile": "sfx/chime.mp3"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mascot",
+          "variant": "pixel_cat",
+          "pose": "happy",
+          "x": 815,
+          "y": 1380,
+          "scale": 0.84,
+          "glassesMode": "on",
+          "pawAction": "point_up",
+          "leaderTarget": { "x": 630, "y": 870 }
+        }
+      ]
+    },
+    {
+      "id": "scene_09",
+      "theme": "paper_grid",
+      "captionPosition": "top",
+      "narration": "Jadi mulai sekarang, kalau temen lo chat \"OTW, sepuluh menit lagi nyampe\", mending lo tinggal tidur dulu. Percaya deh, pas lo bangun, dia baru aja selesai milih baju.",
+      "duration_sec": 10.92,
+      "transition": "none",
+      "camera": { "zoomStart": 1.0, "zoomEnd": 1.05, "panX": 0, "shake": 0 },
+      "cards": [
+        {
+          "type": "thumb_compare_cards",
+          "x": 540,
+          "y": 800,
+          "width": 860,
+          "headerText": "Split Screen Realita",
+          "title": "OTW 10 Menit Lagi Nyampe",
+          "lines": [
+            "😴|Lo Tidur Pulas|Di atas sofa",
+            "⏰|Pas Lo Bangun|Plot twist...",
+            "👕|Temen Lo|Baru milih baju"
+          ],
+          "calloutRight": "TIDUR DULU AJA"
+        }
+      ],
+      "props": [
+        {
+          "type": "clock",
+          "x": 245,
+          "y": 1200,
+          "scale": 0.78,
+          "rotation": -9,
+          "delayFrames": 90,
+          "entrance": "pop",
+          "playSfx": true,
+          "sfxFile": "sfx/pop.mp3"
+        }
+      ],
+      "characters": [
+        {
+          "id": "mascot",
+          "variant": "pixel_cat",
+          "pose": "laughing",
+          "x": 815,
+          "y": 1380,
+          "scale": 0.84,
+          "glassesMode": "toggle",
+          "leaderTarget": { "x": 620, "y": 900 }
+        }
+      ]
+    }
+  ]
+}

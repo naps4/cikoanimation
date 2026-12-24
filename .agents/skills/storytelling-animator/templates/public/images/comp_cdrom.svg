@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="cdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="28%" stop-color="#F5D0FE"/>
+      <stop offset="52%" stop-color="#FEF08A"/>
+      <stop offset="76%" stop-color="#BBF7D0"/>
+      <stop offset="100%" stop-color="#BAE6FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#F4EFE2"/>
+  <!-- CD Shadow -->
+  <circle cx="206" cy="208" r="154" fill="#111111" opacity="0.16"/>
+  <!-- Iridescent CD-ROM Disc -->
+  <circle cx="200" cy="200" r="154" fill="url(#cdGrad)" stroke="#111111" stroke-width="7"/>
+  <!-- Rainbow reflection wedges -->
+  <path d="M 200 200 L 110 75 A 154 154 0 0 1 178 48 Z" fill="#FFFFFF" opacity="0.55"/>
+  <path d="M 200 200 L 290 325 A 154 154 0 0 1 222 352 Z" fill="#FFFFFF" opacity="0.55"/>
+  <!-- Inner transparent ring & center hole -->
+  <circle cx="200" cy="200" r="54" fill="#E2E8F0" stroke="#111111" stroke-width="5"/>
+  <circle cx="200" cy="200" r="24" fill="#F4EFE2" stroke="#111111" stroke-width="5"/>
+  <!-- Retro label badge -->
+  <rect x="132" y="276" width="136" height="36" rx="10" fill="#111111"/>
+  <text x="200" y="301" text-anchor="middle" font-family="monospace" font-size="22" font-weight="900" fill="#FFFFFF">CD-ROM</text>
+</svg>

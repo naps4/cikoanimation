@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Classic PCB Green Board -->
+  <rect x="18" y="18" width="364" height="364" rx="22" fill="#1B6E3D" stroke="#111111" stroke-width="6"/>
+  <rect x="30" y="30" width="340" height="340" rx="14" fill="#218349"/>
+
+  <!-- Mounting Holes -->
+  <circle cx="52" cy="52" r="11" fill="#F4EFE2" stroke="#D4AF37" stroke-width="5"/>
+  <circle cx="348" cy="52" r="11" fill="#F4EFE2" stroke="#D4AF37" stroke-width="5"/>
+  <circle cx="52" cy="348" r="11" fill="#F4EFE2" stroke="#D4AF37" stroke-width="5"/>
+  <circle cx="348" cy="348" r="11" fill="#F4EFE2" stroke="#D4AF37" stroke-width="5"/>
+
+  <!-- Gold Copper Traces -->
+  <g fill="none" stroke="#E5C158" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 145 145 L 95 95 L 95 58"/>
+    <path d="M 165 145 L 130 110 L 130 58"/>
+    <path d="M 235 145 L 275 105 L 320 105"/>
+    <path d="M 255 180 L 330 180"/>
+    <path d="M 255 215 L 300 260 L 300 325"/>
+    <path d="M 200 255 L 200 335"/>
+    <path d="M 165 255 L 125 295 L 85 295"/>
+    <path d="M 145 200 L 72 200"/>
+    <path d="M 145 170 L 95 170 L 72 145"/>
+  </g>
+
+  <!-- Solder Pads (Gold Vias) -->
+  <g fill="#FDE047" stroke="#92400E" stroke-width="3">
+    <circle cx="95" cy="58" r="8"/><circle cx="130" cy="58" r="8"/>
+    <circle cx="320" cy="105" r="8"/><circle cx="330" cy="180" r="8"/>
+    <circle cx="300" cy="325" r="8"/><circle cx="200" cy="335" r="8"/>
+    <circle cx="85" cy="295" r="8"/><circle cx="72" cy="200" r="8"/>
+    <circle cx="72" cy="145" r="8"/>
+  </g>
+
+  <!-- Central IC Microchip -->
+  <rect x="148" y="148" width="112" height="112" rx="12" fill="#0F172A" opacity="0.35"/>
+  <rect x="142" y="142" width="116" height="116" rx="12" fill="#1F2937" stroke="#111111" stroke-width="5"/>
+  <circle cx="164" cy="164" r="7" fill="#64748B"/>
+  <text x="200" y="210" text-anchor="middle" font-family="monospace" font-size="28" font-weight="900" fill="#E5E7EB">PCB</text>
+
+  <!-- SMD Resistors & Capacitors -->
+  <rect x="64" y="232" width="44" height="20" rx="5" fill="#D97706" stroke="#111111" stroke-width="3"/>
+  <rect x="76" y="232" width="6" height="20" fill="#EF4444"/>
+  <rect x="90" y="232" width="6" height="20" fill="#FDE047"/>
+
+  <circle cx="315" cy="238" r="22" fill="#3B82F6" stroke="#111111" stroke-width="4"/>
+  <path d="M 303 238 L 327 238 M 315 226 L 315 250" stroke="#DBEAFE" stroke-width="4"/>
+
+  <rect x="205" y="64" width="54" height="24" rx="5" fill="#F59E0B" stroke="#111111" stroke-width="3"/>
+</svg>

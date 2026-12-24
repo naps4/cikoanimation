@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Classic Teal Windows 95/3.1 Desktop -->
+  <rect width="400" height="400" fill="#008080"/>
+
+  <!-- Classic 3D Window Frame -->
+  <rect x="40" y="48" width="320" height="252" rx="4" fill="#C0C0C0" stroke="#111111" stroke-width="5"/>
+  <!-- Blue Title Bar -->
+  <rect x="48" y="56" width="304" height="36" fill="#000080"/>
+  <text x="64" y="81" font-family="monospace" font-size="20" font-weight="900" fill="#FFFFFF">Windows GUI</text>
+  <!-- Window buttons -->
+  <rect x="318" y="64" width="24" height="20" fill="#C0C0C0" stroke="#111111" stroke-width="2"/>
+  <text x="330" y="80" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="900" fill="#111111">×</text>
+
+  <!-- White inner workspace -->
+  <rect x="52" y="100" width="296" height="186" fill="#FFFFFF" stroke="#808080" stroke-width="3"/>
+
+  <!-- Classic 4-color Windows Logo Badge -->
+  <g transform="translate(88, 128)">
+    <rect x="0" y="0" width="44" height="44" rx="4" fill="#EF4444" stroke="#111111" stroke-width="3"/>
+    <rect x="50" y="0" width="44" height="44" rx="4" fill="#22C55E" stroke="#111111" stroke-width="3"/>
+    <rect x="0" y="50" width="44" height="44" rx="4" fill="#3B82F6" stroke="#111111" stroke-width="3"/>
+    <rect x="50" y="50" width="44" height="44" rx="4" fill="#FACC15" stroke="#111111" stroke-width="3"/>
+  </g>
+
+  <!-- Folder & File icons -->
+  <rect x="228" y="136" width="76" height="54" rx="6" fill="#FACC15" stroke="#111111" stroke-width="4"/>
+  <rect x="228" y="124" width="34" height="16" rx="4" fill="#F59E0B" stroke="#111111" stroke-width="3"/>
+  <text x="266" y="212" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#111111">My PC</text>
+
+  <!-- Classic Pixel Mouse Cursor clicking -->
+  <polygon points="262,174 262,248 282,228 298,256 312,248 296,220 322,220" fill="#FFFFFF" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Bottom Taskbar + Start Button -->
+  <rect x="0" y="346" width="400" height="54" fill="#C0C0C0" stroke="#111111" stroke-width="4"/>
+  <rect x="12" y="356" width="106" height="34" rx="4" fill="#E5E7EB" stroke="#111111" stroke-width="3"/>
+  <text x="65" y="380" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="900" fill="#111111">Start</text>
+</svg>

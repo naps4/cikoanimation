@@ -1,0 +1,947 @@
+[
+  {
+    "word": "Lo",
+    "startMs": 0,
+    "endMs": 200
+  },
+  {
+    "word": "tau",
+    "startMs": 200,
+    "endMs": 400
+  },
+  {
+    "word": "gak,",
+    "startMs": 400,
+    "endMs": 600
+  },
+  {
+    "word": "kebohongan",
+    "startMs": 1000,
+    "endMs": 1500
+  },
+  {
+    "word": "terbesar",
+    "startMs": 1500,
+    "endMs": 1960
+  },
+  {
+    "word": "di",
+    "startMs": 1960,
+    "endMs": 2140
+  },
+  {
+    "word": "Indonesia",
+    "startMs": 2140,
+    "endMs": 2520
+  },
+  {
+    "word": "itu",
+    "startMs": 2520,
+    "endMs": 2940
+  },
+  {
+    "word": "bukan",
+    "startMs": 2940,
+    "endMs": 3240
+  },
+  {
+    "word": "janji",
+    "startMs": 3240,
+    "endMs": 3560
+  },
+  {
+    "word": "politik,",
+    "startMs": 3560,
+    "endMs": 4180
+  },
+  {
+    "word": "tapi",
+    "startMs": 4320,
+    "endMs": 4720
+  },
+  {
+    "word": "dua",
+    "startMs": 4720,
+    "endMs": 4940
+  },
+  {
+    "word": "kata:",
+    "startMs": 4940,
+    "endMs": 5320
+  },
+  {
+    "word": "\"Gue",
+    "startMs": 6020,
+    "endMs": 6420
+  },
+  {
+    "word": "OTW.\"",
+    "startMs": 6420,
+    "endMs": 7980
+  },
+  {
+    "word": "Ini",
+    "startMs": 8480,
+    "endMs": 8780
+  },
+  {
+    "word": "bukan",
+    "startMs": 8780,
+    "endMs": 9020
+  },
+  {
+    "word": "survei",
+    "startMs": 9020,
+    "endMs": 9400
+  },
+  {
+    "word": "beneran",
+    "startMs": 9400,
+    "endMs": 9860
+  },
+  {
+    "word": "ya,",
+    "startMs": 9860,
+    "endMs": 10060
+  },
+  {
+    "word": "tapi",
+    "startMs": 10420,
+    "endMs": 10860
+  },
+  {
+    "word": "kalau",
+    "startMs": 10860,
+    "endMs": 11140
+  },
+  {
+    "word": "kita",
+    "startMs": 11140,
+    "endMs": 11340
+  },
+  {
+    "word": "bedah,",
+    "startMs": 11340,
+    "endMs": 11860
+  },
+  {
+    "word": "80%",
+    "startMs": 12180,
+    "endMs": 12960
+  },
+  {
+    "word": "orang",
+    "startMs": 12960,
+    "endMs": 13340
+  },
+  {
+    "word": "yang",
+    "startMs": 13340,
+    "endMs": 13580
+  },
+  {
+    "word": "bilang",
+    "startMs": 13580,
+    "endMs": 13780
+  },
+  {
+    "word": "OTW",
+    "startMs": 13780,
+    "endMs": 14320
+  },
+  {
+    "word": "itu",
+    "startMs": 14320,
+    "endMs": 14680
+  },
+  {
+    "word": "sebenernya",
+    "startMs": 14680,
+    "endMs": 15320
+  },
+  {
+    "word": "masih",
+    "startMs": 15320,
+    "endMs": 15500
+  },
+  {
+    "word": "di",
+    "startMs": 15500,
+    "endMs": 15680
+  },
+  {
+    "word": "kamar",
+    "startMs": 15680,
+    "endMs": 15880
+  },
+  {
+    "word": "mandi.",
+    "startMs": 15880,
+    "endMs": 16360
+  },
+  {
+    "word": "Boro-boro",
+    "startMs": 16700,
+    "endMs": 17280
+  },
+  {
+    "word": "naik",
+    "startMs": 17280,
+    "endMs": 17600
+  },
+  {
+    "word": "motor,",
+    "startMs": 17600,
+    "endMs": 17920
+  },
+  {
+    "word": "megang",
+    "startMs": 18380,
+    "endMs": 18660
+  },
+  {
+    "word": "handuk",
+    "startMs": 18660,
+    "endMs": 18920
+  },
+  {
+    "word": "aja",
+    "startMs": 18920,
+    "endMs": 19100
+  },
+  {
+    "word": "belum",
+    "startMs": 19100,
+    "endMs": 19300
+  },
+  {
+    "word": "tentu.",
+    "startMs": 19300,
+    "endMs": 19700
+  },
+  {
+    "word": "Biasanya",
+    "startMs": 20140,
+    "endMs": 20800
+  },
+  {
+    "word": "mereka",
+    "startMs": 21080,
+    "endMs": 21240
+  },
+  {
+    "word": "ngetik",
+    "startMs": 21240,
+    "endMs": 21640
+  },
+  {
+    "word": "\"OTW\"",
+    "startMs": 21640,
+    "endMs": 22240
+  },
+  {
+    "word": "sambil",
+    "startMs": 22240,
+    "endMs": 22680
+  },
+  {
+    "word": "nunggu",
+    "startMs": 22680,
+    "endMs": 23000
+  },
+  {
+    "word": "air",
+    "startMs": 23000,
+    "endMs": 23180
+  },
+  {
+    "word": "ember",
+    "startMs": 23180,
+    "endMs": 23460
+  },
+  {
+    "word": "penuh,",
+    "startMs": 23460,
+    "endMs": 23880
+  },
+  {
+    "word": "Atau",
+    "startMs": 24160,
+    "endMs": 24700
+  },
+  {
+    "word": "lagi",
+    "startMs": 24700,
+    "endMs": 24900
+  },
+  {
+    "word": "konser",
+    "startMs": 24900,
+    "endMs": 25240
+  },
+  {
+    "word": "solo",
+    "startMs": 25240,
+    "endMs": 25560
+  },
+  {
+    "word": "nyanyi",
+    "startMs": 25560,
+    "endMs": 25840
+  },
+  {
+    "word": "lagu",
+    "startMs": 25840,
+    "endMs": 26120
+  },
+  {
+    "word": "galau",
+    "startMs": 26120,
+    "endMs": 26640
+  },
+  {
+    "word": "hehe.",
+    "startMs": 26640,
+    "endMs": 27180
+  },
+  {
+    "word": "Lanjut,",
+    "startMs": 27760,
+    "endMs": 28100
+  },
+  {
+    "word": "15%",
+    "startMs": 28460,
+    "endMs": 29200
+  },
+  {
+    "word": "sisanya",
+    "startMs": 29200,
+    "endMs": 29640
+  },
+  {
+    "word": "itu",
+    "startMs": 29640,
+    "endMs": 30380
+  },
+  {
+    "word": "golongan",
+    "startMs": 30380,
+    "endMs": 30900
+  },
+  {
+    "word": "yang",
+    "startMs": 30900,
+    "endMs": 31040
+  },
+  {
+    "word": "baru",
+    "startMs": 31040,
+    "endMs": 31540
+  },
+  {
+    "word": "banget",
+    "startMs": 31540,
+    "endMs": 31780
+  },
+  {
+    "word": "melek.",
+    "startMs": 31780,
+    "endMs": 32120
+  },
+  {
+    "word": "Niatnya",
+    "startMs": 32540,
+    "endMs": 33060
+  },
+  {
+    "word": "cuma",
+    "startMs": 33060,
+    "endMs": 33300
+  },
+  {
+    "word": "mau",
+    "startMs": 33300,
+    "endMs": 33540
+  },
+  {
+    "word": "merem",
+    "startMs": 33540,
+    "endMs": 33840
+  },
+  {
+    "word": "5",
+    "startMs": 33840,
+    "endMs": 34080
+  },
+  {
+    "word": "menit",
+    "startMs": 34080,
+    "endMs": 34360
+  },
+  {
+    "word": "sebelum",
+    "startMs": 34360,
+    "endMs": 34680
+  },
+  {
+    "word": "berangkat,",
+    "startMs": 34680,
+    "endMs": 35140
+  },
+  {
+    "word": "eh",
+    "startMs": 35460,
+    "endMs": 35640
+  },
+  {
+    "word": "bangun-bangun,",
+    "startMs": 35640,
+    "endMs": 36420
+  },
+  {
+    "word": "langit",
+    "startMs": 36620,
+    "endMs": 36760
+  },
+  {
+    "word": "udah",
+    "startMs": 36760,
+    "endMs": 36940
+  },
+  {
+    "word": "berubah",
+    "startMs": 36940,
+    "endMs": 37240
+  },
+  {
+    "word": "warna.",
+    "startMs": 37240,
+    "endMs": 37700
+  },
+  {
+    "word": "Pas",
+    "startMs": 38080,
+    "endMs": 38240
+  },
+  {
+    "word": "ditanya",
+    "startMs": 38240,
+    "endMs": 38580
+  },
+  {
+    "word": "di mana,",
+    "startMs": 38580,
+    "endMs": 39100
+  },
+  {
+    "word": "jarinya",
+    "startMs": 39480,
+    "endMs": 39860
+  },
+  {
+    "word": "refleks",
+    "startMs": 39860,
+    "endMs": 40280
+  },
+  {
+    "word": "ngetik",
+    "startMs": 40280,
+    "endMs": 40700
+  },
+  {
+    "word": "\"OTW\",",
+    "startMs": 40700,
+    "endMs": 41120
+  },
+  {
+    "word": "Padahal",
+    "startMs": 41440,
+    "endMs": 42020
+  },
+  {
+    "word": "nyawanya",
+    "startMs": 42020,
+    "endMs": 42480
+  },
+  {
+    "word": "aja",
+    "startMs": 42480,
+    "endMs": 42780
+  },
+  {
+    "word": "masih",
+    "startMs": 42780,
+    "endMs": 43020
+  },
+  {
+    "word": "ketinggalan",
+    "startMs": 43020,
+    "endMs": 43660
+  },
+  {
+    "word": "di",
+    "startMs": 43660,
+    "endMs": 43800
+  },
+  {
+    "word": "alam",
+    "startMs": 43800,
+    "endMs": 44000
+  },
+  {
+    "word": "mimpi.",
+    "startMs": 44000,
+    "endMs": 44400
+  },
+  {
+    "word": "Jujur",
+    "startMs": 44880,
+    "endMs": 45160
+  },
+  {
+    "word": "aja,",
+    "startMs": 45160,
+    "endMs": 45440
+  },
+  {
+    "word": "gue",
+    "startMs": 45860,
+    "endMs": 46040
+  },
+  {
+    "word": "juga",
+    "startMs": 46040,
+    "endMs": 46240
+  },
+  {
+    "word": "sering",
+    "startMs": 46240,
+    "endMs": 46520
+  },
+  {
+    "word": "gini",
+    "startMs": 46520,
+    "endMs": 46780
+  },
+  {
+    "word": "sih.",
+    "startMs": 46780,
+    "endMs": 47080
+  },
+  {
+    "word": "Malu-maluin",
+    "startMs": 47540,
+    "endMs": 48060
+  },
+  {
+    "word": "emang,",
+    "startMs": 48060,
+    "endMs": 48460
+  },
+  {
+    "word": "tapi",
+    "startMs": 48860,
+    "endMs": 49040
+  },
+  {
+    "word": "gimana",
+    "startMs": 49040,
+    "endMs": 49440
+  },
+  {
+    "word": "dong?",
+    "startMs": 49440,
+    "endMs": 49660
+  },
+  {
+    "word": "Kasur",
+    "startMs": 50060,
+    "endMs": 50380
+  },
+  {
+    "word": "tuh",
+    "startMs": 50380,
+    "endMs": 50520
+  },
+  {
+    "word": "punya",
+    "startMs": 50520,
+    "endMs": 50740
+  },
+  {
+    "word": "gaya",
+    "startMs": 50740,
+    "endMs": 50960
+  },
+  {
+    "word": "gravitasi",
+    "startMs": 50960,
+    "endMs": 51540
+  },
+  {
+    "word": "sendiri",
+    "startMs": 51540,
+    "endMs": 52040
+  },
+  {
+    "word": "hahaha.",
+    "startMs": 52040,
+    "endMs": 52760
+  },
+  {
+    "word": "Nah,",
+    "startMs": 53380,
+    "endMs": 54000
+  },
+  {
+    "word": "yang",
+    "startMs": 54400,
+    "endMs": 54600
+  },
+  {
+    "word": "5%",
+    "startMs": 54600,
+    "endMs": 55100
+  },
+  {
+    "word": "terakhir",
+    "startMs": 55100,
+    "endMs": 55560
+  },
+  {
+    "word": "ini",
+    "startMs": 55560,
+    "endMs": 55860
+  },
+  {
+    "word": "spesies",
+    "startMs": 55860,
+    "endMs": 56500
+  },
+  {
+    "word": "paling",
+    "startMs": 56500,
+    "endMs": 57020
+  },
+  {
+    "word": "langka.",
+    "startMs": 57020,
+    "endMs": 57480
+  },
+  {
+    "word": "Mereka",
+    "startMs": 57900,
+    "endMs": 58360
+  },
+  {
+    "word": "yang",
+    "startMs": 58360,
+    "endMs": 58540
+  },
+  {
+    "word": "beneran",
+    "startMs": 58540,
+    "endMs": 59060
+  },
+  {
+    "word": "udah",
+    "startMs": 59060,
+    "endMs": 59220
+  },
+  {
+    "word": "di",
+    "startMs": 59220,
+    "endMs": 59400
+  },
+  {
+    "word": "jalan.",
+    "startMs": 59400,
+    "endMs": 59680
+  },
+  {
+    "word": "Kalau",
+    "startMs": 60120,
+    "endMs": 60320
+  },
+  {
+    "word": "lo",
+    "startMs": 60320,
+    "endMs": 60520
+  },
+  {
+    "word": "punya",
+    "startMs": 60520,
+    "endMs": 60780
+  },
+  {
+    "word": "temen",
+    "startMs": 60780,
+    "endMs": 61080
+  },
+  {
+    "word": "yang",
+    "startMs": 61080,
+    "endMs": 61220
+  },
+  {
+    "word": "bilang",
+    "startMs": 61220,
+    "endMs": 61420
+  },
+  {
+    "word": "OTW",
+    "startMs": 61420,
+    "endMs": 62020
+  },
+  {
+    "word": "dan",
+    "startMs": 62020,
+    "endMs": 62240
+  },
+  {
+    "word": "beneran",
+    "startMs": 62240,
+    "endMs": 62780
+  },
+  {
+    "word": "udah",
+    "startMs": 62780,
+    "endMs": 62940
+  },
+  {
+    "word": "di",
+    "startMs": 62940,
+    "endMs": 63120
+  },
+  {
+    "word": "atas",
+    "startMs": 63120,
+    "endMs": 63320
+  },
+  {
+    "word": "motor,",
+    "startMs": 63320,
+    "endMs": 63640
+  },
+  {
+    "word": "buruan",
+    "startMs": 64120,
+    "endMs": 64440
+  },
+  {
+    "word": "deh,",
+    "startMs": 64440,
+    "endMs": 64660
+  },
+  {
+    "word": "lo",
+    "startMs": 64800,
+    "endMs": 64920
+  },
+  {
+    "word": "jaga",
+    "startMs": 64920,
+    "endMs": 65040
+  },
+  {
+    "word": "baik-baik.",
+    "startMs": 65040,
+    "endMs": 65560
+  },
+  {
+    "word": "Itu",
+    "startMs": 65940,
+    "endMs": 66200
+  },
+  {
+    "word": "temen",
+    "startMs": 66200,
+    "endMs": 66640
+  },
+  {
+    "word": "udah",
+    "startMs": 66640,
+    "endMs": 66800
+  },
+  {
+    "word": "setara",
+    "startMs": 66800,
+    "endMs": 67340
+  },
+  {
+    "word": "sama",
+    "startMs": 67340,
+    "endMs": 67520
+  },
+  {
+    "word": "barang",
+    "startMs": 67520,
+    "endMs": 67820
+  },
+  {
+    "word": "antik,",
+    "startMs": 67820,
+    "endMs": 68220
+  },
+  {
+    "word": "susah",
+    "startMs": 68500,
+    "endMs": 68820
+  },
+  {
+    "word": "banget",
+    "startMs": 68820,
+    "endMs": 69240
+  },
+  {
+    "word": "dicari",
+    "startMs": 69240,
+    "endMs": 69680
+  },
+  {
+    "word": "hehe.",
+    "startMs": 69680,
+    "endMs": 70340
+  },
+  {
+    "word": "Jadi",
+    "startMs": 70840,
+    "endMs": 71220
+  },
+  {
+    "word": "mulai",
+    "startMs": 71220,
+    "endMs": 71600
+  },
+  {
+    "word": "sekarang,",
+    "startMs": 71600,
+    "endMs": 72020
+  },
+  {
+    "word": "kalau",
+    "startMs": 72420,
+    "endMs": 72640
+  },
+  {
+    "word": "temen",
+    "startMs": 72640,
+    "endMs": 72980
+  },
+  {
+    "word": "lo",
+    "startMs": 72980,
+    "endMs": 73100
+  },
+  {
+    "word": "chat",
+    "startMs": 73100,
+    "endMs": 73300
+  },
+  {
+    "word": "\"OTW,",
+    "startMs": 73300,
+    "endMs": 73980
+  },
+  {
+    "word": "10",
+    "startMs": 73980,
+    "endMs": 74440
+  },
+  {
+    "word": "menit",
+    "startMs": 74440,
+    "endMs": 74740
+  },
+  {
+    "word": "lagi",
+    "startMs": 74740,
+    "endMs": 74920
+  },
+  {
+    "word": "nyampe\",",
+    "startMs": 74920,
+    "endMs": 75340
+  },
+  {
+    "word": "mending",
+    "startMs": 75500,
+    "endMs": 76100
+  },
+  {
+    "word": "lo",
+    "startMs": 76100,
+    "endMs": 76340
+  },
+  {
+    "word": "tinggal",
+    "startMs": 76340,
+    "endMs": 76580
+  },
+  {
+    "word": "tidur",
+    "startMs": 76580,
+    "endMs": 76880
+  },
+  {
+    "word": "dulu.",
+    "startMs": 76880,
+    "endMs": 77220
+  },
+  {
+    "word": "Percaya",
+    "startMs": 77660,
+    "endMs": 78020
+  },
+  {
+    "word": "deh,",
+    "startMs": 78020,
+    "endMs": 78240
+  },
+  {
+    "word": "pas",
+    "startMs": 78600,
+    "endMs": 78700
+  },
+  {
+    "word": "lo",
+    "startMs": 78700,
+    "endMs": 78900
+  },
+  {
+    "word": "bangun,",
+    "startMs": 78900,
+    "endMs": 79340
+  },
+  {
+    "word": "dia",
+    "startMs": 79720,
+    "endMs": 79880
+  },
+  {
+    "word": "baru",
+    "startMs": 79880,
+    "endMs": 80420
+  },
+  {
+    "word": "aja",
+    "startMs": 80420,
+    "endMs": 80660
+  },
+  {
+    "word": "selesai",
+    "startMs": 80660,
+    "endMs": 81040
+  },
+  {
+    "word": "milih",
+    "startMs": 81040,
+    "endMs": 81320
+  },
+  {
+    "word": "baju.",
+    "startMs": 81320,
+    "endMs": 81760
+  }
+]
